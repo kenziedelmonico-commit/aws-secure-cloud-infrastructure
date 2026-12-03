@@ -2,7 +2,8 @@
 Secure AWS cloud infrastructure demonstrating network segmentation, identity management, Linux amdinistration, and cloud security
 Project overview
 This project was built as an introductory demonstration into the design and deployment of a segmented cloud infrastructure within AWS. The environment focuses on cloud networking, infrastructure security, IAM, and Linux systems administration (specifically RHEL).
-Project Objectives
+
+Project Objectives:
 - Design secure and scalable virtual network
 - Implement public and private network segmentations (subnets)
 - configure the routing table and internet connectivity
