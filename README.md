@@ -11,3 +11,11 @@ Project Objectives:
 - Deploy and administer the RHEL EC2 instance
 - Document architectural decisions and technical challenges
 - Transition manually deployed infrastructres into IaC
+
+AWS Services in Infrastructure:
+- Amazon VPC: Isolated virtual network
+- Amazon EC2: RHEL compute infrastructure
+- AWS IAM: Identity and access management
+- Internet Gateway: Internet connectivity for eligible resources
+- Route Tables: Network Traffic Routing
+- Security Groups: Resource-level traffic filtering
